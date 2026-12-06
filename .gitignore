@@ -1,0 +1,34 @@
+# Environments & Secrets
+.env
+.venv/
+venv/
+env/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Large ML / Voice Models (Download separately)
+vosk_models/
+piper_models/
+*.onnx
+*.onnx.json
+
+# Generated Audio & Logs
+*.wav
+*.mp3
+*.log
+
+# Trial & Prototype Files
+aaa.py
+test2.py
+test_movement.py
+commands.txt
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
